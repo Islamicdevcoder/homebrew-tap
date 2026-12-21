@@ -1,4 +1,4 @@
-﻿cask "islamic-tv-os" do
+cask "islamic-tv-os" do
   version "6.3.2"
   sha256 "60efacc63e0895540e37a0af0cbe88417350f3b83578bb55be6110688f22698c"
 
