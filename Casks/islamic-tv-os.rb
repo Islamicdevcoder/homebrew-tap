@@ -1,6 +1,6 @@
 cask "islamic-tv-os" do
-  version "6.3.2"
-  sha256 "60efacc63e0895540e37a0af0cbe88417350f3b83578bb55be6110688f22698c"
+  version "6.6.0"
+  sha256 "bc0ffe488d0ac6557ba5e68383e719e434edaa3c8023a2c51d8eb3a6ce64376d"
 
   url "https://github.com/Islamicdevcoder/islamic-tv-os/releases/download/v#{version}/Islamic.TV.OS_#{version}_aarch64.dmg"
   name "Islamic TV OS"
